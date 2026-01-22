@@ -1,0 +1,25 @@
+[project]
+name = "matplotlib-lut-generator"
+version = "0.1.0"
+description = "Create 1D and 3D LUTs from Matplotlib colormaps for color grading software"
+authors = [
+    {name = "Christian Kapeller", email = "christian.kapeller@rotezelle.net"}
+]
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.8"
+dependencies = [
+    "numpy>=1.20.0",
+    "matplotlib>=3.5.0",
+    "pillow>=9.0.0",
+]
+
+[project.scripts]
+create-matplotlib-lut = "create_matplotlib_lut:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["create_matplotlib_lut"]

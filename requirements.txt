@@ -1,0 +1,4 @@
+# Requirements for matplotlib LUT generation scripts
+numpy>=1.20.0
+matplotlib>=3.5.0
+pillow>=9.0.0
